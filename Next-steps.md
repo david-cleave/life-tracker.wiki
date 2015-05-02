@@ -1,2 +1,2 @@
-Getting an access token and using it to access protected content.
-Getting the application to run locally using local instance of SQL server. Check that the cloud-hosted app still runs against the SQL Azure database okay.
+* Getting an access token and using it to access protected content.
+* Getting the application to run locally using local instance of SQL server. Check that the cloud-hosted app still runs against the SQL Azure database okay.
