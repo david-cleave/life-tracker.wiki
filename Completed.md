@@ -1,0 +1,1 @@
+Deployed application to Azure which can register a user - the new user appears in the table dbo.AspNetUsers.
