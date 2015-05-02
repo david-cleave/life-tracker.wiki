@@ -1,1 +1,3 @@
-You should be able to clone the repository and open the solution in Visual Studio using LifeTracker.sln. In order to publish it, you will need an Azure subscription. You can then publish the LifeTracker website. It requires a SQL Azure database, and the Azure website will need a connection string setting called DefaultConnection which points to that database.
+You should be able to clone the repository and open the solution in Visual Studio using LifeTracker.sln. In order to publish it, you will need an Azure subscription. You can then publish the LifeTracker website. (If you are logged into Visual Studio, you will simply have to choose the Azure website to publish to.)
+
+The application requires a SQL Azure database, and the Azure website will need a connection string setting called DefaultConnection which points to that database.
