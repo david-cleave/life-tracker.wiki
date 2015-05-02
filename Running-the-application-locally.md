@@ -1,0 +1,3 @@
+You will need to create a website in your local IIS for the web application. You will need to create a hosts file entry pointing to 127.0.0.1.
+You will need a local database with a login and user corresponding to those mentioned in the connection string DatabaseConnection in the application's web.config file. The database will need to accept SQL Server Authentication, not just Windows Authentication.
+You could of course just change the connection string DefaultConnection to point to any database you like.
